@@ -1,0 +1,5 @@
+{
+  "required_skills":["Python","Flask","SQL","Pandas"],
+  "cities":["Chennai","Bangalore","Mumbai"],
+  "organizations":["Novacis"]
+}
